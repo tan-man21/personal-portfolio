@@ -902,3 +902,14 @@ textarea {
 }
 
 /*# sourceMappingURL=style.css.map */
+
+
+.phone {
+  scale: 50%;
+  position: relative;
+  bottom: 150px;
+}
+
+.phone-cont {
+  height: fit-content;
+}
