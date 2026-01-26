@@ -914,3 +914,10 @@ textarea {
 .phone-cont {
   height: 750px;
 }
+
+@media only screen and (max-width: 600px) {
+  .phone-cont {
+    height: 300px!important;
+  }
+  
+}
